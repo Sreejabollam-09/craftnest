@@ -1,0 +1,264 @@
+.oc-container {
+  min-height: 100vh;
+  background: #f8f7ff;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.oc-box {
+  background: white;
+  border-radius: 20px;
+  padding: 48px 40px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 4px 30px rgba(124,58,237,0.08);
+}
+
+.oc-check {
+  width: 64px;
+  height: 64px;
+  background: #7c3aed;
+  border-radius: 50%;
+  color: white;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.oc-box h2 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 8px;
+}
+
+.oc-sub {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.oc-id {
+  text-align: center;
+  background: #f5f3ff;
+  color: #7c3aed;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.oc-section {
+  margin-bottom: 28px;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 20px;
+}
+
+.oc-section h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 14px;
+}
+
+.oc-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f8f8f8;
+}
+
+.oc-item img {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #f0f0f0;
+}
+
+.oc-item-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px;
+}
+
+.oc-item-price {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+
+.oc-item-total {
+  margin-left: auto;
+  font-weight: 700;
+  color: #7c3aed;
+  font-size: 15px;
+}
+
+.oc-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f3ff;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 28px;
+  font-size: 16px;
+  color: #333;
+}
+
+.oc-total strong {
+  font-size: 20px;
+  color: #7c3aed;
+}
+
+.oc-payment {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.oc-cod-badge {
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.oc-payment p {
+  color: #888;
+  font-size: 13px;
+  margin: 0;
+}
+
+.oc-track {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 16px;
+}
+
+.oc-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  position: relative;
+}
+
+.oc-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #e8e8e8;
+  color: #aaa;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.oc-step.done .oc-dot {
+  background: #7c3aed;
+  color: white;
+}
+
+.oc-line {
+  position: absolute;
+  left: 15px;
+  top: 32px;
+  width: 2px;
+  height: 28px;
+  background: #e8e8e8;
+}
+
+.oc-step.done .oc-line {
+  background: #7c3aed;
+}
+
+.oc-step-info {
+  padding: 6px 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.oc-step-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.oc-step.done .oc-step-label {
+  color: #7c3aed;
+}
+
+.oc-step-date {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.oc-eta {
+  background: #f0fdf4;
+  color: #166534;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  border: 1px solid #bbf7d0;
+}
+
+.oc-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.oc-btn-primary {
+  flex: 1;
+  background: #7c3aed;
+  color: white;
+  text-align: center;
+  padding: 13px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.oc-btn-primary:hover { background: #6d28d9; }
+
+.oc-btn-secondary {
+  flex: 1;
+  background: white;
+  color: #7c3aed;
+  text-align: center;
+  padding: 13px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 14px;
+  border: 1.5px solid #e0d4ff;
+  transition: all 0.2s;
+}
+
+.oc-btn-secondary:hover { background: #f5f3ff; }
+
+.oc-empty {
+  text-align: center;
+  padding: 60px;
+  color: #888;
+}

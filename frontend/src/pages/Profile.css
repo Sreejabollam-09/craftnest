@@ -1,0 +1,161 @@
+.profile-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: white;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 4px;
+}
+
+.profile-header p {
+  color: #888;
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.profile-role {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.profile-role.seller {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.profile-role.buyer {
+  background: #f0fdf4;
+  color: #16a34a;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-num {
+  font-size: 28px;
+  font-weight: 800;
+  color: #7c3aed;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #888;
+}
+
+.profile-orders h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 16px;
+}
+
+.profile-order-card {
+  background: white;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  border: 1px solid #f0f0f0;
+}
+
+.poc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.poc-id {
+  font-size: 13px;
+  font-weight: 700;
+  color: #7c3aed;
+}
+
+.poc-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+
+.poc-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.poc-item-name {
+  background: #f8f7ff;
+  color: #555;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.poc-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.poc-date { color: #aaa; font-size: 13px; }
+.poc-total { font-weight: 700; color: #1a1a2e; font-size: 15px; }
+
+.profile-empty {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+  font-size: 15px;
+  background: white;
+  border-radius: 14px;
+}
+
+.profile-empty a { color: #7c3aed; font-weight: 600; }

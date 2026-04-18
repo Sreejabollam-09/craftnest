@@ -1,0 +1,157 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 64px;
+  background: white;
+  border-bottom: 1px solid #efefef;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-brand {
+  font-size: 21px;
+  font-weight: 800;
+  color: #7c3aed;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  flex-shrink: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Base link style */
+.nav-link {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 7px 13px;
+  border-radius: 8px;
+  transition: all 0.18s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.nav-link.active {
+  background: #f5f3ff;
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+/* Cart special style */
+.nav-cart {
+  background: #faf8ff;
+  color: #7c3aed !important;
+  border: 1px solid #e9e3ff;
+}
+
+.nav-cart:hover {
+  background: #ede9fe !important;
+}
+
+/* Seller: Add Product button */
+.nav-sell {
+  background: #7c3aed !important;
+  color: white !important;
+  padding: 7px 15px !important;
+  border-radius: 8px;
+  font-weight: 600 !important;
+}
+
+.nav-sell:hover {
+  background: #6d28d9 !important;
+  color: white !important;
+}
+
+/* Profile pill */
+.nav-profile-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #333;
+  padding: 5px 12px 5px 5px;
+  border: 1.5px solid #e8e3ff;
+  border-radius: 30px;
+  transition: all 0.18s;
+  margin-left: 6px;
+}
+
+.nav-profile-link:hover {
+  border-color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.nav-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #7c3aed;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nav-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Register button */
+.nav-register {
+  background: #7c3aed;
+  color: white !important;
+  padding: 7px 16px !important;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.18s;
+  margin-left: 4px;
+}
+
+.nav-register:hover {
+  background: #6d28d9;
+}
+
+/* Logout button */
+.nav-logout {
+  background: none;
+  border: 1.5px solid #e0e0e0;
+  color: #666;
+  padding: 6px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  margin-left: 4px;
+  transition: all 0.18s;
+  white-space: nowrap;
+}
+
+.nav-logout:hover {
+  border-color: #dc2626;
+  color: #dc2626;
+  background: #fef2f2;
+}
